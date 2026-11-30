@@ -1,7 +1,7 @@
 Package: BFM
 Type: Package
 Title: Beta Factor Model
-Version: 0.2.11
+Version: 3.0.0
 Authors@R: c(person(given = "Guangbao", family = "Guo", role = c("aut", "cre"), email = "ggb11111111@163.com"),
     person(given = "Jiahui", family = "Feng", role = "aut", email = "fengjh0601@163.com"))
 Author: Guangbao Guo [aut, cre],
@@ -14,9 +14,9 @@ Depends: R (>= 3.5.0)
 Suggests: testthat (>= 3.0.0), spelling, betareg, zoib
 NeedsCompilation: no
 LazyData: true
-RoxygenNote: 7.3.3
-Imports: MASS, psych, stats
+Imports: MASS, psych, stats, caret, matrixcalc, ggplot2, tidyr
 Language: en-US
-Packaged: 2026-05-12 12:44:40 UTC; Administrator
+Config/roxygen2/version: 8.1.1
+Packaged: 2026-11-25 12:14:02 UTC; Administrator
 Repository: CRAN
-Date/Publication: 2026-05-18 18:20:13 UTC
+Date/Publication: 2026-11-30 12:30:02 UTC
